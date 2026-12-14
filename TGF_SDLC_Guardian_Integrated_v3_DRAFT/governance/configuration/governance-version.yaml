@@ -1,0 +1,13 @@
+schema_version: '1.0'
+package_version: '1.1.0-draft'
+status: draft_pending_policy_owner_approval
+policy_owner: TO_BE_ASSIGNED
+project_governance_owner: TO_BE_ASSIGNED
+template_owner: TO_BE_ASSIGNED
+approved_at_utc: null
+approval_reference: null
+source_documents:
+  - AI Software Engineering Guidelines_v1.docx
+  - GitHub_Copilot_SOI_version1.0 - signed.pdf
+  - AI Native SDLC Playbook_designv2.pdf
+change_control: approval_required_before_activation

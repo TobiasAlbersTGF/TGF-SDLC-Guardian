@@ -1,0 +1,18 @@
+schema_version: '1.0'
+status: draft_pending_approval
+required_gates:
+  - repository_or_branch_creation
+  - missing_folder_or_template_creation
+  - planning_approval
+  - design_approval
+  - implementation_plan_approval
+  - implementation_review
+  - test_approval
+  - release_approval
+  - final_acceptance
+  - governance_rule_or_template_change
+approval_decisions: [Approved, Changes Required, Rejected, Deferred]
+required_fields: [project, work_item, stage, artifact, approver, role, decision, timestamp_utc, evidence_reference]
+formal_authorization: verify_in_authoritative_system
+silence_is_approval: false
+agent_self_approval_allowed: false

@@ -1,0 +1,13 @@
+schema_version: '1.0'
+status: draft_pending_approval
+reporting:
+  enabled: true
+  output_format: markdown
+  reports:
+    sdlc_progress: {update_on_stage_change: true}
+    compliance_report: {update_on_stage_change: true}
+    ai_usage_report: {update_after_ai_assisted_activity: true}
+    approval_report: {update_after_approval: true}
+  verification: evidence_required_for_completed_status
+  privacy: no_secrets_or_sensitive_personal_data
+  version_control: {enabled: true, automatic_commits: false}

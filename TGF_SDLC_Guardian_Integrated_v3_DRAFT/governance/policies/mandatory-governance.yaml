@@ -1,0 +1,88 @@
+schema_version: '1.0'
+status: draft_pending_policy_owner_approval
+organization: The Global Fund
+policy_precedence:
+  - organizational_security_and_secure_sdlc
+  - ai_software_engineering_guidelines
+  - github_copilot_soi
+  - approved_project_standards
+  - approved_additional_controls
+controls:
+  HITL-001:
+    description: Human approval before each mandatory SDLC stage transition
+    mandatory: true
+    stages: [PLAN, DESIGN, BUILD, TEST, DEPLOY, MAINTAIN]
+    evidence: [approval_record, authoritative_approval_reference]
+    enforcement: human_gate
+  REQ-001:
+    description: Human-reviewed requirements and testable acceptance criteria
+    mandatory: true
+    stages: [PLAN]
+    evidence: [requirements_document, approval_record]
+    enforcement: review
+  DEV-001:
+    description: Human-authored failing tests or equivalent executable specifications before AI-generated implementation
+    mandatory: true
+    stages: [BUILD]
+    evidence: [test_specification_reference, developer_confirmation]
+    enforcement: review
+  DEV-002:
+    description: AI-generated functions or logical blocks limited to 25 logical lines; batches limited to 50 lines of AI-generated logic
+    mandatory: true
+    stages: [BUILD]
+    parameters: {max_function_logical_lines: 25, max_batch_logic_lines: 50}
+    evidence: [human_code_review]
+    enforcement: review
+  DEV-003:
+    description: No autonomous staging or commits; developer reviews and manually commits
+    mandatory: true
+    stages: [BUILD, DEPLOY]
+    evidence: [developer_review_record]
+    enforcement: permissions_and_review
+  SEC-001:
+    description: Prohibit AI generation of security-critical implementation in restricted categories
+    mandatory: true
+    stages: [DESIGN, BUILD]
+    restricted_categories: [authentication, authorization, cryptography, security_critical_architecture, security_critical_root_cause_fixes]
+    evidence: [risk_classification, human_review_record]
+    enforcement: human_review_and_access_control
+  QA-001:
+    description: Applicable tests and approved quality gates must pass
+    mandatory: true
+    stages: [TEST, DEPLOY]
+    evidence: [test_results, sonarqube_gate_reference]
+    enforcement: ci_and_review
+  QA-002:
+    description: Test effectiveness assurance; code coverage alone does not demonstrate effective testing
+    mandatory: false
+    status: proposed_pending_governance_approval
+    stages: [TEST, DEPLOY, MAINTAIN]
+    policy_source: proposed_quality_enhancement_from_Mark_Thristan_discussion
+    evidence: [requirements_test_traceability, critical_path_test_review, assertion_quality_review, branch_coverage_review, test_stability_report]
+    additional_indicators: [mutation_testing, escaped_defects, test_maintenance_effort]
+    enforcement: human_review_and_reporting
+    note: Do not treat proposed metrics as existing organizational thresholds; do not block release solely on unapproved QA-002 criteria
+  SEC-002:
+    description: Required dependency vulnerability scan and SBOM evidence
+    mandatory: true
+    stages: [TEST, DEPLOY]
+    evidence: [scan_reference, sbom_reference]
+    enforcement: ci_and_review
+  PR-001:
+    description: Approved target branch, human owner, required peer review and AI usage declaration
+    mandatory: true
+    stages: [DEPLOY]
+    evidence: [pull_request_reference, reviewer_approval_reference, ai_usage_record]
+    enforcement: branch_policy
+  REL-001:
+    description: Authorized human release approval and no bypass of mandatory gates
+    mandatory: true
+    stages: [DEPLOY]
+    evidence: [release_authorization_reference, deployment_record]
+    enforcement: release_permissions
+  TRACE-001:
+    description: Traceability from work item to requirements, tests, PR and deployment
+    mandatory: true
+    stages: [PLAN, DESIGN, BUILD, TEST, DEPLOY, MAINTAIN]
+    evidence: [work_item_reference, traceability_record]
+    enforcement: review

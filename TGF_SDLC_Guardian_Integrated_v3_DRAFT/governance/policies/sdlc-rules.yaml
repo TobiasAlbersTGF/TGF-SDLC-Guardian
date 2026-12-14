@@ -1,0 +1,11 @@
+schema_version: '1.0'
+status: draft_pending_approval
+stages:
+  PLAN: {required_artifacts: [intent, requirements], approval_gate: planning_approval}
+  DESIGN: {required_artifacts: [specification, architecture], approval_gate: design_approval}
+  BUILD: {required_artifacts: [implementation_plan, development_log, ai_usage], approval_gate: implementation_review}
+  TEST: {required_artifacts: [test_plan, test_results, scan_evidence, sbom_evidence], approval_gate: test_approval}
+  DEPLOY: {required_artifacts: [pull_request, release_checklist, deployment_record], approval_gate: release_approval}
+  MAINTAIN: {required_artifacts: [maintenance_log, lessons_learned, handover_evidence], approval_gate: final_acceptance}
+statuses: [Not Started, In Progress, Awaiting Human Approval, Completed, Blocked]
+transition_rule: never_advance_without_verified_evidence_and_required_human_approval

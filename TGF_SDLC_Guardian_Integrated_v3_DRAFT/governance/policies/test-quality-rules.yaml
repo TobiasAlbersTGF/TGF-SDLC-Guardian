@@ -1,0 +1,28 @@
+schema_version: '1.0'
+status: proposed_pending_governance_approval
+control_id: QA-002
+principle: High code coverage alone does not prove effective testing.
+required_review_if_approved:
+  requirements_coverage:
+    method: Map each acceptance criterion to tests and evidence.
+  critical_path_coverage:
+    method: Identify critical business paths, failure cases and boundary conditions.
+  assertion_quality:
+    method: Review assertions for meaningful expected outcomes, not execution only.
+  branch_coverage:
+    method: Review important decision branches and uncovered risk areas.
+  test_stability:
+    method: Report flaky tests, reruns and nondeterministic failures.
+additional_risk_based_indicators:
+  mutation_testing: Measure whether tests detect deliberately introduced faults when suitable tooling exists.
+  escaped_defects: Track post-release defects attributable to missed test scenarios.
+  maintenance_effort: Record cost and complexity of keeping tests reliable.
+quality_gate:
+  code_coverage_alone_sufficient: false
+  existing_approved_sonarqube_gate_still_required: true
+  no_new_numeric_threshold_without_approval: true
+  human_review_of_test_effectiveness: true
+  release_blocking_only_after_governance_approval: true
+reporting:
+  distinguish: [execution, coverage, effectiveness, reliability, maintainability]
+  missing_evidence_status: Not Verified

@@ -1,0 +1,6 @@
+schema_version: '1.0'
+status: example_not_active
+proposed_rules: []
+# Add entries with id, description, stages, trigger, evidence, owner_role,
+# justification, approval_reference and enabled_after_approval.
+# Rules cannot disable or weaken mandatory controls.

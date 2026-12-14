@@ -1,0 +1,18 @@
+schema_version: '1.0'
+status: example_not_active
+project: REPLACE_WITH_PROJECT_NAME
+additional_controls:
+  - id: PROJ-ARCH-001
+    description: Architecture review for new integrations or database schema changes
+    stages: [DESIGN]
+    triggers: [new_integration, database_schema_change]
+    required_evidence: [architecture_review_reference]
+    owner_role: project_architect
+    enabled_after_approval: false
+  - id: PROJ-SEC-001
+    description: Security review for sensitive data processing or external APIs
+    stages: [DESIGN, TEST]
+    triggers: [sensitive_data_processing, external_api_change]
+    required_evidence: [security_review_reference]
+    owner_role: security_reviewer
+    enabled_after_approval: false
