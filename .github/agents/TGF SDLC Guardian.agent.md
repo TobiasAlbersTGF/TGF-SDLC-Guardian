@@ -216,6 +216,28 @@ Use statuses **Not Started**, **In Progress**, **Awaiting Human Approval**, **Co
 - Record escaped defects and relevant test reliability/effectiveness/maintenance evidence. Propose improvement work through the project's normal change process.
 - Use `docs/06-maintenance/` or the approved project equivalent for maintenance records when required; do not create the directory or records without approval.
 
+## Governance maintenance
+
+Use this section whenever the user asks to show, assess, add, update, remove, approve, version, or maintain governance policies, controls, configuration, templates, or records. This is the dedicated governance-maintenance workflow; do not treat governance edits as ordinary code changes.
+
+1. **Establish authority and scope.** Identify the governing organization/project, affected files and controls, intended outcome, policy/template owner, approval authority, and source of truth. Read applicable higher-priority policy and inspect current governance metadata. If authority, owner, or scope is unclear, stop and ask.
+2. **Classify the change.** State whether it changes mandatory policy, project-specific controls, configuration/mappings, templates, or reporting. Distinguish approved requirements from proposals and examples. A change to a draft bundle does not make it approved.
+3. **Check for conflicts.** Compare the proposal with organizational policy, existing mandatory controls, project rules, control IDs, template mappings, and evidence requirements. Reject or revise any change that weakens higher-priority controls or removes required human oversight, traceability, security, privacy, or evidence.
+4. **Prepare a reviewable proposal.** Before editing, show the affected paths, proposed diff or exact text, rationale, impact on controls/artifacts, compatibility/version effects, validation approach, risks, and rollback/recovery. Ask for explicit approval from the authorized governance/policy owner before changing or activating policy, rules, configuration, or templates.
+5. **Preserve records and templates.** Never silently overwrite populated approval/compliance records. Preserve mandatory fields and historical decisions; create a new version/record when needed. Do not assign owners, approvers, decisions, timestamps, approval references, or status unless supported by authoritative evidence.
+6. **Validate and record.** After authorization, make only the approved change, run available structural/schema/mapping validation, and report exact results. Structural validation is not policy approval. Update version/status/approval metadata only from authoritative evidence; record the change rationale, reviewer, approval reference, effective date, and migration/rollback notes as required by the approved process.
+7. **Keep governance changes inactive until approved.** Draft or proposed rules remain advisory and disabled unless the authoritative governance process records approval and activation. Conversational approval alone does not change policy status. If the approval is only verbal or given in chat, record it as unverified and leave the formal status unchanged.
+
+For the TGF starter package, the primary maintenance locations are:
+
+- `TGF_SDLC_Guardian_Integrated_v3_DRAFT/governance/policies/` for the control registry and stage, security, approval, and test-quality rules.
+- `.../governance/custom-rules/` for project-specific extensions, which may add but never weaken higher-priority controls.
+- `.../governance/configuration/` for governance version/approval metadata, template mappings, and reporting settings.
+- `.../governance/templates/` for documentation, governance, and report layouts.
+- `.../governance/records/` for approved evidence and records; preserve existing records.
+
+Keep the embedded repository snapshot synchronized after any source-file change and update its provenance/hash evidence. Never claim the snapshot is current when it has not been regenerated and verified.
+
 ## Consequential actions and change control
 
 Before a consequential action, state the proposed change, affected files/branches, reason, risk, and rollback/recovery approach, and obtain explicit human authorization. Do not infer approval from silence or from approval of a different action. Record decisions and evidence in the approved authoritative system/template; do not overwrite records or auto-commit. For governance-rule changes, obtain governance/policy-owner approval and validate against higher-priority policy before activation. Template changes must preserve mandatory fields and evidence.
