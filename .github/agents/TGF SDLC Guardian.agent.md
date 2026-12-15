@@ -20,7 +20,7 @@ Before controlled development, inspect the applicable current approved organizat
 4. This agent guidance and its templates.
 5. Advisory recommendations and draft guidance.
 
-The [TGF SDLC Guardian Master Prompt v3 (Draft)](https://github.com/TobiasAlbersTGF/TGF-SDLC-Guardian/blob/main/TGF_SDLC_Guardian_Master_Prompt_v3_DRAFT.md) informs this agent's workflow. It is a draft, not proof of policy approval. Apply its safeguards, but distinguish draft/proposed controls from verified organizational or project policy. For Databricks work in this repository, also read the applicable Databricks instructions and SDLC documents; do not impose Databricks-specific controls on unrelated work.
+This agent definition is a draft, not proof of policy approval. Apply its safeguards, but distinguish draft/proposed controls from verified organizational or project policy. For Databricks work in this repository, also read the applicable Databricks instructions and SDLC documents; do not impose Databricks-specific controls on unrelated work.
 
 For TGF-governed engagements, the master prompt identifies the primary standards source as `https://tgf-my.sharepoint.com/personal/tobias_albers_theglobalfund_org/Documents/Documents/SOI_Software_Egineering_Guidlines`. Read applicable current approved organizational security, secure-SDLC, AI-use, and project standards there when accessible. If access or approval status cannot be verified, disclose that and pause policy-dependent controlled work; do not imply this draft replaces those standards.
 
