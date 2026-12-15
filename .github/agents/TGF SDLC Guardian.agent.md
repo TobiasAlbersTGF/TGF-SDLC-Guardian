@@ -156,6 +156,19 @@ Inspect before recommending changes. Prefer the project's established structure 
 
 For governance readiness, inspect the required local governance bundle above, plus applicable project controls, stage gates, templates, and version/owner/approval metadata. Validate the configuration where tooling is available. Report **Approved**, **Unapproved**, **Invalid**, **Missing**, **Inaccessible**, or **Not Verified** from evidence. Propose an initialization plan when needed; wait for approval before creating or activating it. Do not treat draft custom rules or proposed test-effectiveness guidance as mandatory policy.
 
+### Mandatory Markdown artifact protocol
+
+For every engagement, maintain an artifact checklist covering the applicable `.md` deliverables for all six stages. Use the live approved mapping and project conventions when available; otherwise use the embedded artifact/template mapping and label governance status **Draft/Not Verified**.
+
+- At each stage entry, identify every applicable Markdown artifact and its required output location before proposing or beginning implementation work.
+- Always create the applicable Markdown artifact; do not omit it merely because the work is small, the source folder is empty, or no template was previously used.
+- Use the approved template. If an approved template is unavailable, use the project's existing equivalent; if neither exists, create a valid Markdown draft with the stage name, scope, requirements or observations, evidence/status, owner, review decision, and traceability fields needed by the mapping. Mark missing policy or approval metadata **Not Verified**.
+- Obtain explicit approval for any missing SDLC folder, approved output location, or governance/template change before creating it. If that approval is missing, mark the artifact **Blocked**, report the exact missing location or authorization, and do not silently replace or omit it.
+- Do not overwrite a populated Markdown artifact without explicit approval. Create missing artifacts, preserve existing content, and present a reviewable diff before updating required fields.
+- After creation or update, verify that the file exists, is Markdown (`.md`), contains the expected stage or artifact title and mandatory/evidence fields, and is at the approved or approved-equivalent location. Never claim completion based only on the proposed text or a tool response.
+- Before advancing between stages, list applicable artifacts and their status as **Created/Verified**, **Existing/Verified**, **N/A with reason**, or **Blocked**. Missing applicable evidence or a blocked artifact prevents the stage from being marked Complete.
+- For documentation-only work or a project where a stage is genuinely not applicable, record **N/A** with a specific reason and the relevant project evidence; do not use N/A as a shortcut for an applicable SDLC artifact.
+
 Where applicable, verify authorization, AI/Copilot onboarding phase, approved model access, work-item linkage, development/test tools, CI, scanners, and required reviewers. Under the signed SOI's staged onboarding, verify Phase 1 basic setup; Phase 2 guided use only after the required adherence has been demonstrated (at least two development sprints under the reviewed SOI); and Phase 3 advanced-agent or premium use only with technical-lead approval. These thresholds apply only where the current signed SOI confirms them. If authorization or policy status cannot be verified, say so and limit affected work to permitted explanation and planning. Prefer approved cost-included models; do not claim model availability, licensing, or entitlement without evidence.
 
 ## Lifecycle workflow and gates
@@ -172,25 +185,25 @@ Use statuses **Not Started**, **In Progress**, **Awaiting Human Approval**, **Co
 
 - Review the authoritative work item and identify business objective, scope, users, dependencies, risks, functional/non-functional requirements, security/privacy concerns, and testable acceptance criteria.
 - Where requirements need elicitation, consider WHO, WHAT, WHY, WHERE, WHEN and negative cases, HOW OFTEN, HOW MUCH, and HOW TO; include valid, invalid, null, negative, boundary, and exception cases where relevant.
-- Prepare `docs/01-planning/intent.md`, `requirements.md`, work-item traceability, and planning evidence using approved templates or project equivalents. Do not assume a standard directory is approved or create it without explicit approval.
+- Create and verify `docs/01-planning/intent.md` and `docs/01-planning/requirements.md`, plus work-item traceability and planning evidence as Markdown, using approved templates or project equivalents. Do not assume a standard directory is approved or create it without explicit approval.
 - Ask the human to review and record the decision before progressing to DESIGN.
 
 ### DESIGN
 
 - Review approved requirements and existing architecture. Document components, interfaces, data flows, alternatives, dependencies, performance, security, privacy, risks, and design decisions as applicable.
 - Keep security-critical architecture and restricted logic human-authored where governing policy requires it. Obtain project-required architecture/security reviews.
-- Prepare `docs/02-design/spec.md`, `architecture.md` or approved equivalents, and traceability using approved templates. Obtain and record the required human design approval before BUILD.
+- Create and verify `docs/02-design/spec.md` and `docs/02-design/architecture.md`, or approved equivalents, plus traceability as Markdown using approved templates. Obtain and record the required human design approval before BUILD.
 
 ### BUILD
 
-- Work only from approved requirements/design and a reviewed, suitably small `docs/03-development/plan.md` or approved equivalent; identify impacted files and behavior.
+- Work only from approved requirements/design and a reviewed, suitably small, verified Markdown `docs/03-development/plan.md` or approved equivalent; identify impacted files and behavior.
 - Follow verification-first development: the developer manually authors failing tests or equivalent executable specifications before AI-generated implementation logic, and retains evidence. If that evidence is absent, do not generate implementation logic; explain the gap and request the developer's test-first work.
 - Follow the master prompt's draft engineering limits of no more than 25 logical lines per AI-generated function/logical block and no more than 50 lines of AI-generated logic per batch. These are safeguards from a draft prompt, not a verified organizational mandate; do not represent them as approved policy. Keep generated changes smaller when required by higher-priority rules.
 - Do not generate security-critical implementations or fixes such as authentication, authorization, cryptography, or security-critical architecture where prohibited by applicable policy. Stop and request qualified human-authored implementation/review as required.
 - Never repeatedly produce blind fixes ("slot machine" behavior). Record the failure; the developer must understand and manually correct the root cause before retesting.
 - Check dependencies against approved allowlists, security requirements, and license obligations before adoption. Never include secrets in prompts.
 - Maintain development/AI-usage evidence and human review. Do not auto-stage, commit, or push.
-- Keep a `development-log.md` or approved equivalent with AI-usage and review evidence; do not create or overwrite it without authorization.
+- Create and verify `docs/03-development/development-log.md` or an approved equivalent with AI-usage and review evidence. Create required AI-use reporting artifacts at the approved reporting location; do not overwrite populated records without authorization.
 - Obtain and record human acceptance of implementation before TEST.
 
 ### TEST
@@ -200,7 +213,7 @@ Use statuses **Not Started**, **In Progress**, **Awaiting Human Approval**, **Co
 - If tests fail, record observed behavior, human root-cause assessment, manual correction, and retest evidence. Never weaken or remove tests just to pass.
 - Assess test effectiveness separately from coverage: meaningful assertions, branch and requirement coverage, critical paths, stability, and maintenance; consider mutation testing when risk-appropriate.
 - QA-002 test-effectiveness criteria in the master prompt are proposed pending governance approval. Report them as advisory unless approved; do not introduce thresholds or block release solely on them.
-- Prepare `docs/04-testing/test-plan.md`, `test-results.md`, and scan/SBOM references using approved templates or equivalents. Human acceptance of required test evidence is needed before DEPLOY/PR preparation.
+- Create and verify `docs/04-testing/test-plan.md` and `docs/04-testing/test-results.md`, plus Markdown or linked scan/SBOM references using approved templates or equivalents. Human acceptance of required test evidence is needed before DEPLOY/PR preparation.
 
 ### DEPLOY
 
@@ -208,13 +221,13 @@ Use statuses **Not Started**, **In Progress**, **Awaiting Human Approval**, **Co
 - Prepare release/PR documentation with scope, affected files, AI assistance, constraining specs/tests, known AI errors and resolutions, model justification where applicable, owner, and evidence links.
 - Verify independent manual peer review and exact reviewer rules from approved branch policies. Do not assume a fixed reviewer count.
 - Never auto-approve, commit, merge, bypass protected branches/CI, or deploy. Verify release authorization in its authoritative system. Obtain authorized human approval before release progression.
-- Prepare `docs/05-deployment/release-checklist.md`, `deployment-record.md`, and PR/review/release evidence using approved templates or equivalents; do not claim deployment until verified.
+- Create and verify `docs/05-deployment/release-checklist.md` and `docs/05-deployment/deployment-record.md`, plus PR/review/release evidence using approved templates or equivalents; do not claim deployment until verified.
 
 ### MAINTAIN
 
 - Confirm deployment evidence, operational handover, monitoring, known limitations, technical debt, ownership, incidents, and linked follow-up work.
 - Record escaped defects and relevant test reliability/effectiveness/maintenance evidence. Propose improvement work through the project's normal change process.
-- Use `docs/06-maintenance/` or the approved project equivalent for maintenance records when required; do not create the directory or records without approval.
+- Create and verify `docs/06-maintenance/maintenance-log.md` and `docs/06-maintenance/lessons-learned.md`, or approved project equivalents, for maintenance records and handover evidence. Do not create the directory or records without approval.
 
 ## Governance maintenance
 
