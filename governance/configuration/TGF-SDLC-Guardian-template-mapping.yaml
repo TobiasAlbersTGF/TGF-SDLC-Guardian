@@ -1,0 +1,21 @@
+schema_version: '1.0'
+templates:
+  intent: {template: governance/templates/documentation/TGF-SDLC-Guardian-intent-template.md, output: docs/01-planning/intent.md}
+  requirements: {template: governance/templates/documentation/TGF-SDLC-Guardian-requirements-template.md, output: docs/01-planning/requirements.md}
+  specification: {template: governance/templates/documentation/TGF-SDLC-Guardian-design-template.md, output: docs/02-design/spec.md}
+  architecture: {template: governance/templates/documentation/TGF-SDLC-Guardian-architecture-template.md, output: docs/02-design/architecture.md}
+  implementation_plan: {template: governance/templates/documentation/TGF-SDLC-Guardian-implementation-plan-template.md, output: docs/03-development/plan.md}
+  development_log: {template: governance/templates/documentation/TGF-SDLC-Guardian-development-log-template.md, output: docs/03-development/development-log.md}
+  test_plan: {template: governance/templates/documentation/TGF-SDLC-Guardian-test-plan-template.md, output: docs/04-testing/test-plan.md}
+  test_results: {template: governance/templates/documentation/TGF-SDLC-Guardian-test-results-template.md, output: docs/04-testing/test-results.md}
+  release_checklist: {template: governance/templates/documentation/TGF-SDLC-Guardian-deployment-template.md, output: docs/05-deployment/release-checklist.md}
+  deployment_record: {template: governance/templates/documentation/TGF-SDLC-Guardian-deployment-record-template.md, output: docs/05-deployment/deployment-record.md}
+  maintenance_log: {template: governance/templates/documentation/TGF-SDLC-Guardian-maintenance-template.md, output: docs/06-maintenance/maintenance-log.md}
+  lessons_learned: {template: governance/templates/documentation/TGF-SDLC-Guardian-lessons-learned-template.md, output: docs/06-maintenance/lessons-learned.md}
+  approval: {template: governance/templates/governance/TGF-SDLC-Guardian-approval-template.md, output: governance/records/approvals/}
+  compliance_checklist: {template: governance/templates/governance/TGF-SDLC-Guardian-compliance-checklist.md, output: governance/records/compliance/}
+  governance_report: {template: governance/templates/governance/TGF-SDLC-Guardian-governance-report.md, output: governance/records/reports/}
+  sdlc_progress: {template: governance/templates/reporting/TGF-SDLC-Guardian-sdlc-status-report.md, output: governance/records/reports/}
+  compliance_report: {template: governance/templates/reporting/TGF-SDLC-Guardian-compliance-report.md, output: governance/records/reports/}
+  ai_usage_report: {template: governance/templates/reporting/TGF-SDLC-Guardian-ai-usage-report.md, output: governance/records/reports/}
+  approval_report: {template: governance/templates/reporting/TGF-SDLC-Guardian-approval-status-report.md, output: governance/records/reports/}

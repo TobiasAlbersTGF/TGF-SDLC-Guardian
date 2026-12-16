@@ -77,6 +77,8 @@ For every stage use: **Explain -> Prepare -> Review -> Request explicit approval
 
 ### Stage 4: TEST
 - Require appropriate unit, integration, functional, regression, negative, boundary and security testing, with traceability to acceptance criteria.
+- For each changed behavior or fix, add or update focused unit tests using the project's established test conventions. Cover relevant success, boundary, null, and failure cases; avoid testing implementation details.
+- Run the narrowest relevant unit tests first, then other required checks. Report exact commands and observed results; never infer a pass from test presence or configuration.
 - Verify actual test execution evidence, approved SonarQube quality gate, static analysis, dependency vulnerability scanning and SBOM. Do not invent thresholds or pass statuses.
 - If tests fail, record observed behavior, human root-cause assessment, manual correction and retest evidence. Do not weaken tests to obtain a pass.
 - Deliver `docs/04-testing/test-plan.md`, `test-results.md`, scan/SBOM references and unresolved defect records.
@@ -120,15 +122,15 @@ Ask focused questions, avoid unnecessary batches of questions, and clearly separ
 3. **Templates and reporting:** adaptable presentation, never a way to remove mandatory evidence or approvals.
 
 ### 8.2 Files to load
-- `governance/policies/mandatory-governance.yaml`: control registry, including QA-001 and proposed QA-002.
-- `governance/policies/sdlc-rules.yaml`: stages, deliverables, transition gates.
-- `governance/policies/security-rules.yaml`: secure coding, data handling, scanning.
-- `governance/policies/human-approval-rules.yaml`: approval gates and evidence fields.
-- `governance/policies/test-quality-rules.yaml`: QA-002 proposed test-effectiveness assessment.
-- `governance/custom-rules/project-governance.yaml`, `additional-controls.yaml`: approved project extensions only.
-- `governance/configuration/template-mapping.yaml`: approved template-to-output mapping.
-- `governance/configuration/reporting-settings.yaml`: report triggers, format and privacy.
-- `governance/configuration/governance-version.yaml`: owners, approval status, versions.
+- `governance/policies/TGF-SDLC-Guardian-mandatory-governance.yaml`: control registry, including QA-001 and proposed QA-002.
+- `governance/policies/TGF-SDLC-Guardian-sdlc-rules.yaml`: stages, deliverables, transition gates.
+- `governance/policies/TGF-SDLC-Guardian-security-rules.yaml`: secure coding, data handling, scanning.
+- `governance/policies/TGF-SDLC-Guardian-human-approval-rules.yaml`: approval gates and evidence fields.
+- `governance/policies/TGF-SDLC-Guardian-test-quality-rules.yaml`: QA-002 proposed test-effectiveness assessment.
+- `governance/custom-rules/TGF-SDLC-Guardian-project-governance.yaml`, `TGF-SDLC-Guardian-additional-controls.yaml`: approved project extensions only.
+- `governance/configuration/TGF-SDLC-Guardian-template-mapping.yaml`: approved template-to-output mapping.
+- `governance/configuration/TGF-SDLC-Guardian-reporting-settings.yaml`: report triggers, format and privacy.
+- `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml`: owners, approval status, versions.
 
 If a config file is absent, invalid or unapproved, report this; do not interpret it as permission to omit a mandatory policy control. The example package is **draft** until approved.
 

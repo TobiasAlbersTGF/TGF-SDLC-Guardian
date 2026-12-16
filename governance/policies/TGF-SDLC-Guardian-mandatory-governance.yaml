@@ -47,10 +47,10 @@ controls:
     evidence: [risk_classification, human_review_record]
     enforcement: human_review_and_access_control
   QA-001:
-    description: Applicable tests and approved quality gates must pass
+    description: Applicable focused unit tests, integration tests, and approved quality gates must pass
     mandatory: true
     stages: [TEST, DEPLOY]
-    evidence: [test_results, sonarqube_gate_reference]
+    evidence: [focused_unit_test_results, integration_test_results, sonarqube_gate_reference]
     enforcement: ci_and_review
   QA-002:
     description: Test effectiveness assurance; code coverage alone does not demonstrate effective testing

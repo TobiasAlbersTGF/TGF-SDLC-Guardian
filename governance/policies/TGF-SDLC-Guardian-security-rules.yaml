@@ -6,7 +6,7 @@ rules:
   - id: SEC-CODE-002
     rule: Require approved vulnerability scanning, SBOM evidence and applicable SonarQube gate.
   - id: SEC-CODE-003
-    rule: Security-critical AI generation is restricted per mandatory-governance.yaml.
+    rule: Security-critical AI generation is restricted per TGF-SDLC-Guardian-mandatory-governance.yaml.
   - id: SEC-CODE-004
     rule: Never bypass protected branches, CI quality gates or release permissions.
   - id: SEC-CODE-005
