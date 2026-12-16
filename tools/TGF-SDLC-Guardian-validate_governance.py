@@ -4,13 +4,13 @@ from pathlib import Path
 import sys
 ROOT = Path(__file__).resolve().parents[1]
 required = [
-    'governance/policies/mandatory-governance.yaml',
-    'governance/policies/sdlc-rules.yaml',
-    'governance/policies/security-rules.yaml',
-    'governance/policies/human-approval-rules.yaml',
-    'governance/configuration/template-mapping.yaml',
-    'governance/configuration/reporting-settings.yaml',
-    'governance/configuration/governance-version.yaml',
+    'governance/policies/TGF-SDLC-Guardian-mandatory-governance.yaml',
+    'governance/policies/TGF-SDLC-Guardian-sdlc-rules.yaml',
+    'governance/policies/TGF-SDLC-Guardian-security-rules.yaml',
+    'governance/policies/TGF-SDLC-Guardian-human-approval-rules.yaml',
+    'governance/configuration/TGF-SDLC-Guardian-template-mapping.yaml',
+    'governance/configuration/TGF-SDLC-Guardian-reporting-settings.yaml',
+    'governance/configuration/TGF-SDLC-Guardian-governance-version.yaml',
 ]
 missing = [p for p in required if not (ROOT / p).is_file()]
 try:
@@ -18,7 +18,7 @@ try:
 except ImportError:
     print('PyYAML unavailable; basic required-file check only. Install PyYAML for mapping checks.')
 else:
-    mapping = yaml.safe_load((ROOT / 'governance/configuration/template-mapping.yaml').read_text())
+    mapping = yaml.safe_load((ROOT / 'governance/configuration/TGF-SDLC-Guardian-template-mapping.yaml').read_text())
     for name, item in mapping.get('templates', {}).items():
         template = item.get('template', '')
         output = item.get('output', '')
