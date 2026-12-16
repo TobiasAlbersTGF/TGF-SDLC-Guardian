@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check structural completeness of draft governance package; NOT policy compliance."""
+"""Check structural completeness of the Guardian governance package; NOT policy compliance."""
 from pathlib import Path
 import sys
 ROOT = Path(__file__).resolve().parents[1]

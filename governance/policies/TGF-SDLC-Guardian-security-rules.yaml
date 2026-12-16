@@ -1,5 +1,5 @@
 schema_version: '1.0'
-status: draft_pending_approval
+status: approved
 rules:
   - id: SEC-CODE-001
     rule: Never place secrets, tokens, credentials or sensitive personal data in prompts, code, logs or reports.

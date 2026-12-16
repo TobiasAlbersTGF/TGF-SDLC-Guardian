@@ -1,5 +1,5 @@
 schema_version: '1.0'
-status: draft_pending_policy_owner_approval
+status: approved
 organization: The Global Fund
 policy_precedence:
   - organizational_security_and_secure_sdlc

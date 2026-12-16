@@ -10,14 +10,14 @@ The agent references the source files in this repository; it does not embed a co
 
 ## Repository layout
 
-- `TGF-SDLC-Guardian-Master-Prompt-v3-DRAFT.md` — detailed lifecycle workflow and controls.
-- `governance/policies/` — draft control registry, lifecycle, security, approval, and test-quality rules.
+- `TGF-SDLC-Guardian-Master-Prompt-v3.md` — detailed lifecycle workflow and controls.
+- `governance/policies/` — approved control registry, lifecycle, security, approval, and test-quality rules.
 - `governance/custom-rules/` — inactive examples for project-specific extensions.
 - `governance/configuration/` — version, reporting, and template-mapping settings.
 - `governance/templates/` — named templates for SDLC artifacts and reports.
 - `tools/` — structural validation tooling.
 
-YAML statuses and approval fields are authoritative for the draft package's current state. The materials are not approved organizational policy and do not enforce branch, CI, security, or release controls by themselves.
+The Guardian governance package is approved by Tobias Albers, authorized policy owner, on 2026-12-16. See `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml` for the recorded approval. This package does not replace other applicable organizational policies or technically enforce branch, CI, security, or release controls. QA-002 remains proposed, and example project controls remain inactive.
 
 ## Validation
 

@@ -1,5 +1,5 @@
 schema_version: '1.0'
-status: draft_pending_approval
+status: approved
 required_gates:
   - repository_or_branch_creation
   - missing_folder_or_template_creation

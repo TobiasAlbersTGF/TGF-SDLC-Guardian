@@ -1,13 +1,13 @@
 schema_version: '1.0'
-package_version: '1.1.0-draft'
-status: draft_pending_policy_owner_approval
-policy_owner: TO_BE_ASSIGNED
+package_version: '1.1.0'
+status: approved
+policy_owner: Tobias Albers
 project_governance_owner: TO_BE_ASSIGNED
 template_owner: TO_BE_ASSIGNED
-approved_at_utc: null
-approval_reference: null
+approved_at_utc: '2026-12-16T11:33:31Z'
+approval_reference: 'Policy-owner approval by Tobias Albers, recorded in the Copilot conversation on 2026-12-16; no external decision ID was supplied.'
 source_documents:
   - AI Software Engineering Guidelines_v1.docx
   - GitHub_Copilot_SOI_version1.0 - signed.pdf
   - AI Native SDLC Playbook_designv2.pdf
-change_control: approval_required_before_activation
+change_control: approval_required_for_future_changes

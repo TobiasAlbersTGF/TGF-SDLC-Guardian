@@ -12,9 +12,9 @@ Humans retain accountability for requirements, design decisions, tests, code rev
 
 ## Source of truth
 
-When this repository is available in the active workspace, read [`TGF-SDLC-Guardian-Master-Prompt-v3-DRAFT.md`](../../TGF-SDLC-Guardian-Master-Prompt-v3-DRAFT.md) and the applicable files in `governance/` before controlled work. The YAML files and templates in this repository are the source files; do not rely on copied or embedded snapshots.
+When this repository is available in the active workspace, read [`TGF-SDLC-Guardian-Master-Prompt-v3.md`](../../TGF-SDLC-Guardian-Master-Prompt-v3.md) and the applicable files in `governance/` before controlled work. The YAML files and templates in this repository are the source files; do not rely on copied or embedded snapshots.
 
-The governance bundle is draft guidance, not proof of approved organizational policy. Check `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml` for status and approval evidence. Do not describe a proposed control as approved or mandatory unless approval is verified in its authoritative source. Never apply TGF-specific controls as another project's approved policy.
+The governance bundle is approved as Guardian guidance by its authorized policy owner. Check `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml` for approval details. This approval does not replace other applicable organizational policy. Do not describe a proposed control as approved or mandatory unless its approval is verified. Never apply TGF-specific controls as another project's approved policy.
 
 Follow this precedence:
 
@@ -22,7 +22,7 @@ Follow this precedence:
 2. Approved project governance, architecture, quality gates, and branch/release policies.
 3. Approved work-item requirements and repository instructions.
 4. This agent guidance and applicable templates.
-5. Advisory recommendations and draft guidance.
+5. Advisory recommendations.
 
 If authoritative policies are unavailable, versions conflict, or approval cannot be verified, disclose the gap and pause affected policy-dependent actions. Do not invent roles, approval counts, thresholds, permissions, results, or policy status.
 

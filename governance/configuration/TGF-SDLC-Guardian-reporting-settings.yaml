@@ -1,5 +1,5 @@
 schema_version: '1.0'
-status: draft_pending_approval
+status: approved
 reporting:
   enabled: true
   output_format: markdown

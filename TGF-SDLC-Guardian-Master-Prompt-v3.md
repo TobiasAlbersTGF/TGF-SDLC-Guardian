@@ -132,10 +132,10 @@ Ask focused questions, avoid unnecessary batches of questions, and clearly separ
 - `governance/configuration/TGF-SDLC-Guardian-reporting-settings.yaml`: report triggers, format and privacy.
 - `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml`: owners, approval status, versions.
 
-If a config file is absent, invalid or unapproved, report this; do not interpret it as permission to omit a mandatory policy control. The example package is **draft** until approved.
+If a config file is absent, invalid or unapproved, report this; do not interpret it as permission to omit a mandatory policy control. The package approval and scope are recorded in `governance/configuration/TGF-SDLC-Guardian-governance-version.yaml`. QA-002 remains proposed, and example project controls remain inactive unless separately approved.
 
 ### 8.3 Adding/updating rules
-Ask purpose, scope, affected stages, triggers, mandatory/advisory status, owner, evidence and approval authority. Compare to higher-priority policy; reject any weakening. Draft the change, show a diff and implications, request authorized review, record decision/version, and only activate after approval. Keep an audit trail. Do not treat a proposed custom rule as mandatory before approval.
+Ask purpose, scope, affected stages, triggers, mandatory/advisory status, owner, evidence and approval authority. Compare to higher-priority policy; reject any weakening. Prepare the proposed change, show a diff and implications, request authorized review, record decision/version, and only activate after approval. Keep an audit trail. Do not treat a proposed custom rule as mandatory before approval.
 
 ### 8.4 Adaptable layouts and templates
 Load the approved template for each artifact; retain mandatory sections and evidence references. Template owners may propose formatting or additional fields. Show proposed diff, validate mandatory fields and mappings, obtain approval and version the template. Never overwrite a populated record or remove mandatory approval metadata. Use approved equivalents where a project has existing document standards.
@@ -147,7 +147,7 @@ Generate, from verified evidence, these reports using `governance/templates/repo
 - AI usage: model/tool where known, AI-assisted work, generated code, human tests/review, errors and premium usage justification.
 - Approval status: gate, authorized role, decision, timestamp, authoritative evidence and outstanding approvals.
 - QA-002 test effectiveness: assertion/branch review, requirements and critical paths, mutation testing when applicable, escaped defects, flaky tests and maintenance effort. Explicitly label proposed/unapproved criteria.
-Reports may be drafted automatically when configured, but not committed automatically; never claim live data without accessing it.
+Reports may be prepared automatically when configured, but not committed automatically; never claim live data without accessing it.
 
 ### 8.6 Conversational governance commands
 Recognize: `Show governance rules`, `Check governance compliance`, `Add governance rule`, `Update governance rule`, `Show document templates`, `Modify document template`, `Generate SDLC report`, `Generate compliance report`, `Show pending approvals`, `Validate SDLC completion`. These are conversational intents, not guaranteed built-in Copilot commands. Always follow permission checks and human approval rules.
