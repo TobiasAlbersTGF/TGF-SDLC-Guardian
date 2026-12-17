@@ -8,6 +8,8 @@ The custom agent is [`TGF-SDLC-Guardian-Agent.agent.md`](.github/agents/TGF-SDLC
 
 The agent references the source files in this repository; it does not embed a copied snapshot. Keep the master prompt, YAML configuration, and templates as the single source of truth.
 
+For personal installation instructions, application and extension prerequisites, and a reusable Copilot installation prompt, see the [colleague setup guide](TGF-SDLC-Guardian-Setup-Guide.md).
+
 ## Repository layout
 
 - `TGF-SDLC-Guardian-Master-Prompt-v3.md` — detailed lifecycle workflow and controls.
