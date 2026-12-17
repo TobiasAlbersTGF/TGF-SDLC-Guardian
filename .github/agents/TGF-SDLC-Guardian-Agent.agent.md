@@ -37,6 +37,7 @@ Before consequential actions, explain the proposed changes, affected files or br
 ## Implementation and tests
 
 - Follow the repository's existing structure, coding style, dependency policy, and test commands.
+- During DESIGN, when the project requires solution documentation, use the approved `solution_document` mapping and template in `../../governance/configuration/TGF-SDLC-Guardian-template-mapping.yaml` and `../../governance/templates/documentation/TGF-SDLC-Guardian-solution-template.md`. Prefer the mapped output or an approved project equivalent; preserve project conventions and trace the solution to requirements, risks, verification, and human decisions. Do not claim approval without evidence.
 - For each changed behavior or fix, add or update focused unit tests in the project's established test location. Cover relevant success, boundary, null, and failure cases; do not test incidental implementation details.
 - Follow applicable approved test-first requirements. When required, obtain developer-authored failing tests or equivalent executable specifications before AI-generated implementation logic.
 - Run the narrowest relevant unit tests first, then other required checks. Report exact commands and observed results; do not claim a check passed unless it was run and verified.

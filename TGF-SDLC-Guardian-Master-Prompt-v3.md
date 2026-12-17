@@ -61,8 +61,9 @@ For every stage use: **Explain -> Prepare -> Review -> Request explicit approval
 
 ### Stage 2: DESIGN
 - Review approved requirements and existing architecture. Document components, interfaces, data flows, alternatives, dependencies, performance, security, privacy, risks and design decisions.
+- Prepare a solution design document from the approved `solution_document` template mapping at `docs/02-design/solution.md` or an approved project equivalent. Keep it consistent with the specification and architecture records; trace the proposed solution to requirements, verification evidence, risks, and human decisions. Do not invent approvals or present unresolved decisions as approved.
 - Security-critical architecture and logic remain human-authored where restricted. Require any project-specific architecture or security review triggered by approved rules.
-- Deliver `docs/02-design/spec.md`, `architecture.md` or approved equivalents, requirement traceability and design approval.
+- Deliver `docs/02-design/solution.md`, `spec.md`, `architecture.md` or approved equivalents, requirement traceability and design approval.
 - **Gate:** Obtain designated human technical/design approval before BUILD.
 
 ### Stage 3: BUILD

@@ -4,6 +4,7 @@ templates:
   requirements: {template: governance/templates/documentation/TGF-SDLC-Guardian-requirements-template.md, output: docs/01-planning/requirements.md}
   specification: {template: governance/templates/documentation/TGF-SDLC-Guardian-design-template.md, output: docs/02-design/spec.md}
   architecture: {template: governance/templates/documentation/TGF-SDLC-Guardian-architecture-template.md, output: docs/02-design/architecture.md}
+  solution_document: {template: governance/templates/documentation/TGF-SDLC-Guardian-solution-template.md, output: docs/02-design/solution.md}
   implementation_plan: {template: governance/templates/documentation/TGF-SDLC-Guardian-implementation-plan-template.md, output: docs/03-development/plan.md}
   development_log: {template: governance/templates/documentation/TGF-SDLC-Guardian-development-log-template.md, output: docs/03-development/development-log.md}
   test_plan: {template: governance/templates/documentation/TGF-SDLC-Guardian-test-plan-template.md, output: docs/04-testing/test-plan.md}
